@@ -7,4 +7,4 @@ Just run the container like this:
 ```
 docker run -e DO_SSL_LETS_ENCRYPT_FETCH=true -e EMAIL=you@some.domain -h your.domain.tld --name lamp -p 443:443 -d greyltc/lamp
 ```
-and it will fetch ssl certs that shouldn't give you any browser warnings.
+and it will fetch and install ssl certs into the container at /etc/letscencrypt that shouldn't give you any browser warnings.
